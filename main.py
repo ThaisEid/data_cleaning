@@ -10,4 +10,5 @@ tabela['cód os'] = pd.to_numeric(tabela['cód os'].str.replace('OS-', ''), erro
 tabela['tempo de resolução (h)'] = tabela['tempo de resolução (h)'].fillna(tabela['tempo de resolução (h)'].mean())
 tabela['data/hora os'] = pd.to_datetime(tabela['data/hora os'], format='%Y-%m-%d %H:%M', errors='coerce')
 
+                      
 print(tabela)
