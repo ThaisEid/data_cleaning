@@ -1,0 +1,91 @@
+﻿Funcionário,Status,Data/Hora OS,Cód OS,Descrição da OS,Setor Solicitante,Prioridade,Tempo de Resolução (h)
+Ana Souza,Fechada,2025-08-07 08:00,OS-1000,Troca de sensor de temperatura em incubadora,Hemodiálise,Alta,3.7
+Beatriz Ramos,Aberta,2025-09-12 12:00,OS-1001,Teste de segurança elétrica,Centro Cirúrgico,Alta,
+Ana Souza,Fechada,2025-09-10 08:00,OS-1002,Substituição de bateria em desfibrilador,Hemodiálise,Alta,1.3
+Carlos Lima,Aberta,2025-07-23 11:00,OS-1003,Substituição de bateria em desfibrilador,Neonatologia,Baixa,
+Beatriz Ramos,Aberta,2025-09-27 12:00,OS-1004,Reparo em cabo de ECG,Neonatologia,Baixa,
+Beatriz Ramos,Aberta,2025-07-17 09:00,OS-1005,Limpeza de sensor de oxigênio,Centro Cirúrgico,Baixa,
+Ana Souza,Fechada,2025-07-22 11:00,OS-1006,Manutenção preventiva em respirador,UTI Adulto,Alta,4.7
+Ana Souza,Fechada,2025-07-27 08:00,OS-1007,Ajuste de calibração em bomba de infusão,Hemodiálise,Alta,3.9
+Carlos Lima,Aberta,2025-07-12 14:00,OS-1008,Manutenção preventiva em respirador,UTI Adulto,Alta,
+Beatriz Ramos,Fechada,2025-09-22 12:00,OS-1009,Verificação de alarmes em monitor multiparamétrico,Radiologia,Média,2.6
+Carlos Lima,Aberta,2025-09-28 16:00,OS-1010,Manutenção preventiva em respirador,Neonatologia,Alta,
+Beatriz Ramos,Aberta,2025-09-01 13:00,OS-1011,Substituição de bateria em desfibrilador,Centro Cirúrgico,Média,
+Carlos Lima,Fechada,2025-09-19 12:00,OS-1012,Ajuste de calibração em bomba de infusão,Neonatologia,Alta,1.5
+Beatriz Ramos,Fechada,2025-08-22 13:00,OS-1013,Ajuste de calibração em bomba de infusão,Neonatologia,Média,2.1
+Beatriz Ramos,Aberta,2025-09-11 14:00,OS-1014,Verificação de alarmes em monitor multiparamétrico,Neonatologia,Média,
+Carlos Lima,Fechada,2025-09-18 15:00,OS-1015,Substituição de bateria em desfibrilador,Neonatologia,Baixa,4.3
+Carlos Lima,Fechada,2025-07-16 16:00,OS-1016,Manutenção preventiva em respirador,Emergência,Alta,4.7
+Ana Souza,Fechada,2025-09-10 16:00,OS-1017,Reparo em cabo de ECG,Emergência,Alta,3.4
+Beatriz Ramos,Aberta,2025-08-13 09:00,OS-1018,Verificação de alarmes em monitor multiparamétrico,UTI Adulto,Média,
+Carlos Lima,Aberta,2025-08-25 12:00,OS-1019,Reparo em cabo de ECG,Hemodiálise,Média,
+Ana Souza,Aberta,2025-08-09 10:00,OS-1020,Verificação de alarmes em monitor multiparamétrico,Radiologia,Alta,
+Carlos Lima,Fechada,2025-09-04 15:00,OS-1021,Teste de segurança elétrica,Radiologia,Baixa,4.4
+Carlos Lima,Fechada,2025-09-16 15:00,OS-1022,Checagem de ventilador pulmonar,Neonatologia,Baixa,4.1
+Carlos Lima,Fechada,2025-07-31 12:00,OS-1023,Checagem de ventilador pulmonar,Centro Cirúrgico,Média,1.1
+Carlos Lima,Aberta,2025-07-04 13:00,OS-1024,Manutenção preventiva em respirador,UTI Adulto,Média,
+Beatriz Ramos,Aberta,2025-07-30 11:00,OS-1025,Reparo em cabo de ECG,Emergência,Alta,
+Ana Souza,Fechada,2025-09-24 16:00,OS-1026,Reparo em cabo de ECG,Hemodiálise,Alta,3.7
+Beatriz Ramos,Aberta,2025-09-27 08:00,OS-1027,Reparo em cabo de ECG,Emergência,Média,
+Beatriz Ramos,Fechada,2025-09-08 15:00,OS-1028,Manutenção preventiva em respirador,Emergência,Baixa,1.5
+Carlos Lima,Fechada,2025-09-08 17:00,OS-1029,Configuração de equipamento novo,Hemodiálise,Baixa,4.8
+Beatriz Ramos,Fechada,2025-09-17 14:00,OS-1030,Substituição de bateria em desfibrilador,Emergência,Média,4.9
+Carlos Lima,Aberta,2025-08-11 13:00,OS-1031,Configuração de equipamento novo,Emergência,Baixa,
+Carlos Lima,Aberta,2025-08-03 08:00,OS-1032,Verificação de alarmes em monitor multiparamétrico,UTI Adulto,Alta,
+Carlos Lima,Fechada,2025-07-29 15:00,OS-1033,Manutenção preventiva em respirador,Radiologia,Baixa,2.9
+Beatriz Ramos,Fechada,2025-08-03 09:00,OS-1034,Substituição de bateria em desfibrilador,Hemodiálise,Média,2.0
+Ana Souza,Fechada,2025-09-08 08:00,OS-1035,Verificação de alarmes em monitor multiparamétrico,Emergência,Média,2.3
+Ana Souza,Fechada,2025-08-12 12:00,OS-1036,Verificação de alarmes em monitor multiparamétrico,Radiologia,Média,2.6
+Carlos Lima,Fechada,2025-08-23 10:00,OS-1037,Limpeza de sensor de oxigênio,Hemodiálise,Baixa,3.7
+Carlos Lima,Aberta,2025-09-27 13:00,OS-1038,Troca de sensor de temperatura em incubadora,UTI Adulto,Alta,
+Beatriz Ramos,Fechada,2025-08-30 14:00,OS-1039,Troca de sensor de temperatura em incubadora,Emergência,Média,4.1
+Beatriz Ramos,Aberta,2025-07-27 15:00,OS-1040,Configuração de equipamento novo,Emergência,Alta,
+Beatriz Ramos,Aberta,2025-09-16 09:00,OS-1041,Limpeza de sensor de oxigênio,Emergência,Média,
+Carlos Lima,Fechada,2025-08-06 08:00,OS-1042,Checagem de ventilador pulmonar,Centro Cirúrgico,Alta,1.0
+Ana Souza,Fechada,2025-08-17 16:00,OS-1043,Manutenção preventiva em respirador,Emergência,Média,4.4
+Carlos Lima,Aberta,2025-09-12 15:00,OS-1044,Configuração de equipamento novo,Emergência,Baixa,
+Ana Souza,Fechada,2025-09-28 10:00,OS-1045,Manutenção preventiva em respirador,Hemodiálise,Média,2.8
+Carlos Lima,Aberta,2025-09-12 15:00,OS-1046,Troca de sensor de temperatura em incubadora,Neonatologia,Média,
+Ana Souza,Aberta,2025-09-07 16:00,OS-1047,Reparo em cabo de ECG,Hemodiálise,Baixa,
+Beatriz Ramos,Fechada,2025-07-31 11:00,OS-1048,Checagem de ventilador pulmonar,Neonatologia,Baixa,3.0
+Ana Souza,Fechada,2025-09-13 08:00,OS-1049,Substituição de bateria em desfibrilador,Radiologia,Baixa,4.5
+Beatriz Ramos,Fechada,2025-08-12 09:00,OS-1050,Configuração de equipamento novo,Hemodiálise,Baixa,2.3
+Carlos Lima,Fechada,2025-07-01 16:00,OS-1051,Teste de segurança elétrica,Centro Cirúrgico,Baixa,4.4
+Beatriz Ramos,Aberta,2025-09-01 13:00,OS-1052,Manutenção preventiva em respirador,Hemodiálise,Média,
+Ana Souza,Fechada,2025-09-03 09:00,OS-1053,Verificação de alarmes em monitor multiparamétrico,Neonatologia,Baixa,1.2
+Carlos Lima,Aberta,2025-08-27 09:00,OS-1054,Limpeza de sensor de oxigênio,Radiologia,Baixa,
+Ana Souza,Aberta,2025-07-28 16:00,OS-1055,Limpeza de sensor de oxigênio,Emergência,Baixa,
+Carlos Lima,Aberta,2025-09-20 11:00,OS-1056,Manutenção preventiva em respirador,Radiologia,Baixa,
+Beatriz Ramos,Aberta,2025-07-08 16:00,OS-1057,Reparo em cabo de ECG,Radiologia,Alta,
+Ana Souza,Fechada,2025-07-30 17:00,OS-1058,Ajuste de calibração em bomba de infusão,Emergência,Alta,3.0
+Beatriz Ramos,Fechada,2025-07-06 14:00,OS-1059,Troca de sensor de temperatura em incubadora,UTI Adulto,Alta,4.0
+Carlos Lima,Aberta,2025-08-21 08:00,OS-1060,Verificação de alarmes em monitor multiparamétrico,Radiologia,Baixa,
+Carlos Lima,Aberta,2025-07-22 11:00,OS-1061,Verificação de alarmes em monitor multiparamétrico,Radiologia,Baixa,
+Beatriz Ramos,Aberta,2025-07-17 16:00,OS-1062,Manutenção preventiva em respirador,Radiologia,Média,
+Carlos Lima,Aberta,2025-08-21 13:00,OS-1063,Verificação de alarmes em monitor multiparamétrico,Radiologia,Alta,
+Beatriz Ramos,Aberta,2025-09-10 13:00,OS-1064,Teste de segurança elétrica,Emergência,Baixa,
+Ana Souza,Aberta,2025-07-18 10:00,OS-1065,Checagem de ventilador pulmonar,Neonatologia,Baixa,
+Beatriz Ramos,Fechada,2025-08-10 10:00,OS-1066,Ajuste de calibração em bomba de infusão,Radiologia,Média,4.4
+Ana Souza,Aberta,2025-09-02 11:00,OS-1067,Configuração de equipamento novo,Centro Cirúrgico,Baixa,
+Beatriz Ramos,Aberta,2025-07-22 09:00,OS-1068,Configuração de equipamento novo,Neonatologia,Média,
+Beatriz Ramos,Fechada,2025-09-10 12:00,OS-1069,Troca de sensor de temperatura em incubadora,Hemodiálise,Média,4.4
+Beatriz Ramos,Aberta,2025-07-30 10:00,OS-1070,Teste de segurança elétrica,Neonatologia,Alta,
+Carlos Lima,Aberta,2025-07-22 12:00,OS-1071,Reparo em cabo de ECG,UTI Adulto,Alta,
+Ana Souza,Aberta,2025-08-28 14:00,OS-1072,Teste de segurança elétrica,Radiologia,Baixa,
+Ana Souza,Fechada,2025-09-18 13:00,OS-1073,Limpeza de sensor de oxigênio,Hemodiálise,Baixa,3.2
+Beatriz Ramos,Aberta,2025-09-10 09:00,OS-1074,Limpeza de sensor de oxigênio,Centro Cirúrgico,Baixa,
+Carlos Lima,Aberta,2025-09-28 11:00,OS-1075,Ajuste de calibração em bomba de infusão,UTI Adulto,Alta,
+Beatriz Ramos,Aberta,2025-07-04 15:00,OS-1076,Teste de segurança elétrica,Radiologia,Baixa,
+Ana Souza,Fechada,2025-07-31 14:00,OS-1077,Troca de sensor de temperatura em incubadora,UTI Adulto,Média,3.7
+Ana Souza,Aberta,2025-07-02 13:00,OS-1078,Manutenção preventiva em respirador,UTI Adulto,Baixa,
+Carlos Lima,Fechada,2025-08-04 09:00,OS-1079,Manutenção preventiva em respirador,Emergência,Alta,3.9
+Beatriz Ramos,Fechada,2025-07-16 14:00,OS-1080,Teste de segurança elétrica,Radiologia,Média,1.1
+Carlos Lima,Fechada,2025-07-22 16:00,OS-1081,Teste de segurança elétrica,Centro Cirúrgico,Média,4.3
+Ana Souza,Aberta,2025-08-05 09:00,OS-1082,Manutenção preventiva em respirador,Centro Cirúrgico,Média,
+Ana Souza,Aberta,2025-08-20 12:00,OS-1083,Manutenção preventiva em respirador,Emergência,Baixa,
+Carlos Lima,Aberta,2025-08-29 17:00,OS-1084,Manutenção preventiva em respirador,Hemodiálise,Baixa,
+Ana Souza,Fechada,2025-07-05 10:00,OS-1085,Verificação de alarmes em monitor multiparamétrico,UTI Adulto,Baixa,3.4
+Beatriz Ramos,Aberta,2025-08-12 14:00,OS-1086,Checagem de ventilador pulmonar,Emergência,Média,
+Beatriz Ramos,Fechada,2025-08-22 14:00,OS-1087,Limpeza de sensor de oxigênio,Neonatologia,Alta,3.5
+Ana Souza,Aberta,2025-07-09 09:00,OS-1088,Ajuste de calibração em bomba de infusão,Radiologia,Alta,
+Beatriz Ramos,Aberta,2025-09-01 10:00,OS-1089,Reparo em cabo de ECG,Centro Cirúrgico,Alta,
